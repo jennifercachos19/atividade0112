@@ -1,0 +1,31 @@
+{
+  "usuarios": [
+    {
+      "id": "1",
+      "nome": "joão",
+      "email": "joão@gmail.com",
+      "senha": "2joãos"
+    },
+    {
+      "id": "2",
+      "nome": "maria",
+      "email": "maria@gmail.com",
+      "senha": "maria30"
+    },
+    {
+      "Id": "49771abe-41e0-4889-9139-e6e52418cce1",
+      "nome": "Jennifer Souza da Silva",
+      "email": "jennifer.s.silva13@aluno.senai.br",
+      "senha": "Jenny1910",
+      "id": "y5C-Wc3AG_U"
+    },
+    {
+      "Id": "3f757cf2-1465-41de-bc52-5e9c193ed96e",
+      "nome": "Jennifer Souza da Silva",
+      "email": "jennifer.s.silva13@gmail.com",
+      "senha": "1234",
+      "id": "ZLdU10o4r-E"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
